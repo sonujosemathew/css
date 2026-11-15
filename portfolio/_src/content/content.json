@@ -1,0 +1,668 @@
+{
+ "cases": {
+  "exscape": {
+   "eyebrow": "Product design case study",
+   "title": "Exscape",
+   "lede": "Exscape is a mobile gaming platform where playtime pays off:<br class=\"exscape-desktop-break\"> 120+ games, worldwide competition, and points players redeem for real prizes.",
+   "read": "8 minute read · Strategy to delivery",
+   "screens": [
+    [
+     "{{A}}img/show-09.webp",
+     "Drift Drive game detail with competition and leaderboard"
+    ],
+    [
+     "{{A}}img/show-04.webp",
+     "Spin the Wheel daily rewards screen"
+    ],
+    [
+     "{{A}}img/hero-home.webp",
+     "Exscape home screen showing a featured game, points balance and the rewards banner"
+    ],
+    [
+     "{{A}}img/show-06.webp",
+     "Exscape rewards marketplace"
+    ],
+    [
+     "{{A}}img/show-10.webp",
+     "Exscape monthly leaderboard with prizes"
+    ]
+   ],
+   "meta": "Gaming &amp; social platform · Lead Product Designer · 2021 to present",
+   "metrics": "<div class=\"cv__metric\"><div class=\"cv__metricV\">10M+</div><div class=\"cv__metricL\">Downloads on Google Play</div></div><div class=\"cv__metric\"><div class=\"cv__metricV\">#1 <span>in 5</span></div><div class=\"cv__metricL\">Countries · Entertainment</div></div><div class=\"cv__metric\"><div class=\"cv__metricV\">4.2 <span>★</span></div><div class=\"cv__metricL\">App rating</div></div>",
+   "facts": "<div><dt>My role</dt><dd>Lead Product Designer · design direction + hands on execution</dd></div><div><dt>Scope</dt><dd>End to end product design</dd></div><div><dt>Worked with</dt><dd>Founders, product, engineering, QA and marketing</dd></div>",
+   "story": "<p class=\"cv__storyEyebrow\">The onboarding story</p><h2 class=\"cv__storyH\">Redesigning onboarding to reduce entry bounce by <em>55.6%</em>.</h2><p class=\"cv__storyP\">In launch markets where early drop-off was a major challenge, we made it easier for players to find meaningful value before registering or paying. Entry bounce fell from 58.8% to 26.1% on average across seven markets, where comparable entertainment apps average 70–75%.</p>",
+   "body": "<section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">01 · <b>The context</b></span><h3>A growing platform. A high-stakes first impression.</h3></div><div class=\"cv__secBody\"><h4 class=\"cv__h4lead\">Number one in five countries. Ahead of Netflix in three.</h4><p>On 30 April 2026, Exscape topped Google Play’s free Entertainment chart in Benin, Côte d’Ivoire, Ghana, Tunisia and Ethiopia. In the first three markets, it ranked above Netflix on the same chart.</p><div class=\"cv__panel\"><div class=\"cv__panelHead\">Google Play · Entertainment · Free · snapshot 30 Apr 2026</div><div class=\"cv__row\"><span class=\"cv__rank cv__rank--top\">#1</span><span class=\"cv__country\">🇧🇯 Benin</span><span class=\"cv__rating\">4.09 ★</span><span class=\"cv__ctx\">Netflix ranked #5 in the same Free chart.</span><span class=\"cv__rowEv\"><button class=\"cv__ev\" type=\"button\" data-ev=\"rank-BJ\" data-cap=\"Benin · Google Play Entertainment, Free · 30 April 2026\">Chart capture <svg viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9 9 3\"></path><path d=\"M4.2 3H9v4.8\"></path></svg></button></span></div><div class=\"cv__row\"><span class=\"cv__rank cv__rank--top\">#1</span><span class=\"cv__country\">🇨🇮 Côte d’Ivoire</span><span class=\"cv__rating\">4.09 ★</span><span class=\"cv__ctx\">Netflix ranked #6 in the same Free chart.</span><span class=\"cv__rowEv\"><button class=\"cv__ev\" type=\"button\" data-ev=\"rank-CI\" data-cap=\"Côte d’Ivoire · Google Play Entertainment, Free · 30 April 2026\">Chart capture <svg viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9 9 3\"></path><path d=\"M4.2 3H9v4.8\"></path></svg></button></span></div><div class=\"cv__row\"><span class=\"cv__rank cv__rank--top\">#1</span><span class=\"cv__country\">🇬🇭 Ghana</span><span class=\"cv__rating\">3.91 ★</span><span class=\"cv__ctx\">Netflix ranked #8 in the same Free chart.</span><span class=\"cv__rowEv\"><button class=\"cv__ev\" type=\"button\" data-ev=\"rank-GH\" data-cap=\"Ghana · Google Play Entertainment, Free · 30 April 2026\">Chart capture <svg viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9 9 3\"></path><path d=\"M4.2 3H9v4.8\"></path></svg></button></span></div><div class=\"cv__row\"><span class=\"cv__rank cv__rank--top\">#1</span><span class=\"cv__country\">🇹🇳 Tunisia</span><span class=\"cv__rating\">4.28 ★</span><span class=\"cv__ctx\">YouTube Kids ranked #6 in the same Free chart.</span><span class=\"cv__rowEv\"><button class=\"cv__ev\" type=\"button\" data-ev=\"rank-TN\" data-cap=\"Tunisia · Google Play Entertainment, Free · 30 April 2026\">Chart capture <svg viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9 9 3\"></path><path d=\"M4.2 3H9v4.8\"></path></svg></button></span></div><div class=\"cv__row\"><span class=\"cv__rank cv__rank--top\">#1</span><span class=\"cv__country\">🇪🇹 Ethiopia</span><span class=\"cv__rating\">4.09 ★</span><span class=\"cv__ctx\">Yacine TV ranked #3 in the same Free chart.</span><span class=\"cv__rowEv\"><button class=\"cv__ev\" type=\"button\" data-ev=\"rank-ET\" data-cap=\"Ethiopia · Google Play Entertainment, Free · 30 April 2026\">Chart capture <svg viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9 9 3\"></path><path d=\"M4.2 3H9v4.8\"></path></svg></button></span></div><div class=\"cv__row\"><span class=\"cv__rank\">#6</span><span class=\"cv__country\">🇰🇼 Kuwait</span><span class=\"cv__rating\">4.09 ★</span><span class=\"cv__ctx\">A top 10 position in the Free chart.</span><span class=\"cv__rowEv\"><button class=\"cv__ev\" type=\"button\" data-ev=\"rank-KW\" data-cap=\"Kuwait · Google Play Entertainment, Free · 30 April 2026\">Chart capture <svg viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9 9 3\"></path><path d=\"M4.2 3H9v4.8\"></path></svg></button></span></div><div class=\"cv__row\"><span class=\"cv__rank\">#10</span><span class=\"cv__country\">🇵🇰 Pakistan</span><span class=\"cv__rating\">3.75 ★</span><span class=\"cv__ctx\">A top 10 position in the Free chart.</span><span class=\"cv__rowEv\"><button class=\"cv__ev\" type=\"button\" data-ev=\"rank-PK\" data-cap=\"Pakistan · Google Play Entertainment, Free · 30 April 2026\">Chart capture <svg viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9 9 3\"></path><path d=\"M4.2 3H9v4.8\"></path></svg></button></span></div><div class=\"cv__panelFoot\">AppFollow · Free Entertainment chart · 30 April 2026. Google Play downloads · 11 September 2026.</div></div><p>The reach was there. But too many players were leaving before they could experience what Exscape had to offer.</p></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">02 · <b>The problem</b></span><h3>Players came to play. Entry asked them to wait.</h3></div><div class=\"cv__secBody\"><h4>We were asking for commitment before giving people a reason to care.</h4><p>In the earlier product experience, key features sat behind a paywall. Players had to pay before reaching the first experience that made Exscape feel worthwhile.</p><p>The friction started even earlier. An animated splash, country selection and permission requests all came before exploration. Each asked something of a player who had yet to find value.</p><p>The design challenge was to make that first meaningful experience easier to reach, while keeping clear reasons to choose Premium.</p><div class=\"cv__stat\"><div class=\"cv__statLabel\">The starting point · v1.1.98</div><div class=\"cv__statValue\">58.8%</div><p class=\"cv__statCap\">Average entry bounce across the seven measured markets.</p><p class=\"cv__statFoot\">Entry bounce: players who left before reaching the main app. Average across seven markets.</p></div><h4>More than half never reached the main app.</h4><p>Bounce was above 50% in every measured market, ranging from 50.7% in Kuwait to 68.2% in Ethiopia.</p><p>For those players, the first screen was effectively the whole product. Games, social features and paid benefits never got a chance to matter.</p><div class=\"cv__evs\"><button class=\"cv__ev\" type=\"button\" data-ev=\"bounce-before\" data-cap=\"Bounce rate record\" data-w=\"540\">Bounce rate record <svg viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9 9 3\"></path><path d=\"M4.2 3H9v4.8\"></path></svg></button></div></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">03 · <b>What we identified</b></span><h3>Too much effort. Too little value.</h3></div><div class=\"cv__secBody\"><h4>The first experience carried too much cost.</h4><p>The barriers were connected: time to load, data and storage, decisions to make, and money to spend.</p><p>I brought the entry journey and access model into the same design conversation. Improving an individual screen would only help if the whole journey made it easier to start.</p><div class=\"cv__finds\"><div class=\"cv__find\"><div class=\"cv__findN\">01 /</div><div><h5>A polished splash became a loading barrier.</h5><p>We liked the animated opening. But the devices and connections encountered in our African launch markets made the media-heavy experience slow to load. App size also mattered to players managing storage and mobile data.</p></div></div><div class=\"cv__find\"><div class=\"cv__findN\">02 /</div><div><h5>The product asked for payment too early.</h5><p>When the worthwhile experience was behind payment, a new player had to judge Exscape without really using it. We needed enough free access for value to become tangible.</p></div></div><div class=\"cv__find\"><div class=\"cv__findN\">03 /</div><div><h5>Setup competed with exploration.</h5><p>Manual country selection and permission requests concentrated on the home screen interrupted entry. The product’s setup needs were taking priority over the player’s intention to try a game.</p></div></div></div><p>Our direction: deliver value first. Ask for the next commitment when its benefit is clear.</p></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">04 · <b>What we changed</b></span><h3>One direction. Three connected decisions.</h3></div><div class=\"cv__secBody\"><h4>Give players a way in. Then make that way easier.</h4><h4>1 · Access: let people experience the product before choosing a plan.</h4><p>We opened meaningful exploration to all players, with limits on selected features. The guest experience made play visible; registration and Premium became next steps with something concrete to offer.</p><p>I designed Guest, Freemium and Premium as connected states: what can someone do now, and what additional value makes the next step worthwhile?</p><div class=\"cv__tradeoff\"><b>The trade-off</b><p>We gave up the upfront payment requirement for the core first experience. The commercial choice was to let product value build the reason to subscribe, while retaining paid feature boundaries.</p></div><div class=\"cv__flow\"><div class=\"cv__flowRow\"><div class=\"cv__flowLabel\">Earlier model</div><div class=\"cv__steps\"><span class=\"cv__step\">Arrive</span><span class=\"cv__arrow\" aria-hidden=\"true\">→</span><span class=\"cv__step\">Payment for key features</span><span class=\"cv__arrow\" aria-hidden=\"true\">→</span><span class=\"cv__step\">First worthwhile experience</span></div></div><div class=\"cv__flowRow\"><div class=\"cv__flowLabel\">Redesigned intent</div><div class=\"cv__states\"><div class=\"cv__state\"><span class=\"cv__stateWhen\">Start exploring</span><span class=\"cv__stateName\">Guest</span><p>Try the available experience before creating an account.</p></div><div class=\"cv__state\"><span class=\"cv__stateWhen\">Choose to register</span><span class=\"cv__stateName\">Freemium</span><p>Continue with a free account and its available benefits.</p></div><div class=\"cv__state\"><span class=\"cv__stateWhen\">Optional upgrade</span><span class=\"cv__stateName\">Premium</span><p>Subscribe when additional features are worth paying for.</p></div></div></div></div><div class=\"cv__shots cv__shots--2\"><div class=\"cv__shot\"><div class=\"cv__shotHead\"><b>Start with play</b><span>Redesigned guest home</span></div><img src=\"{{A}}img/d1-home.webp\" alt=\"Guest home shows Play Now prominently and Register in the top right\" loading=\"lazy\"><p class=\"cv__shotNote\">The next action is a game. “Play Now” takes visual priority. “Register” stays available without becoming the centre of the first screen.</p></div><div class=\"cv__shot\"><div class=\"cv__shotHead\"><b>Keep the choice clear</b><span>Free + paid continuation</span></div><img src=\"{{A}}img/d1-register.webp\" alt=\"Registration sheet offering Get Exscape Premium and Continue Free\" loading=\"lazy\"><p class=\"cv__shotNote\">An offer with a free continuation. The paid offer explains the next level of access, while “Continue Free” keeps a route into the experience.</p></div></div><h4>2 · Performance: make the app lighter. A first impression has to load.</h4><p>The splash taught us something uncomfortable: visual quality can become friction when it ignores the conditions people use the product in.</p><p>We compressed assets across the app to reduce its weight. I treated media weight as part of the design experience, working with engineering to balance the visual opening with a more practical route into the product.</p><div class=\"cv__tradeoff\"><b>The trade-off</b><p>Rich visual detail had to earn its cost in download weight and loading. The goal was an engaging opening that players could actually get through.</p></div><div class=\"cv__chart\"><div class=\"cv__bar\"><div class=\"cv__barC\">Before</div><div class=\"cv__barT\"><i style=\"--w:100%\"></i></div><div class=\"cv__barV\">436 MB</div></div><div class=\"cv__bar\"><div class=\"cv__barC\">After</div><div class=\"cv__barT\"><i class=\"on\" style=\"--w:79.8%\"></i></div><div class=\"cv__barV\"><b>348 MB</b></div></div><div class=\"cv__chartFoot\"><span>20.2% smaller</span><span>88 MB removed</span></div></div><h4>3 · Entry friction: move setup out of the player’s way.</h4><p>We removed manual country selection and used location-based country detection. We also changed when permissions appeared: from requests concentrated at entry to requests made when a feature needed them.</p><div class=\"cv__shots cv__shots--1\"><div class=\"cv__shot\"><div class=\"cv__shotHead\"><b>The screen we removed</b></div><img src=\"{{A}}img/d3-country.webp\" alt=\"Country-selection modal covering the Exscape home screen, asking the player to pick a country and confirm\" loading=\"lazy\"></div></div><h4>Country selection became automatic.</h4><p>The old country sheet put a regional setup task in front of exploration. Removing that manual screen let the designed guest journey keep attention on what the player could do.</p><div class=\"cv__change\"><span>Choose country + confirm</span><span aria-hidden=\"true\">→</span><b>Location-based country detection</b></div><h4>Permissions moved to the point of need.</h4><p>A request makes more sense when a player understands the feature it enables. We deferred those requests so they no longer arrived together on the home screen.</p><div class=\"cv__change\"><span>Requests at entry</span><span aria-hidden=\"true\">→</span><b>Request when needed</b></div><div class=\"cv__tradeoff\"><b>The trade-off</b><p>Some features still need to pause for permission. The change was to make that interruption relevant to the player’s chosen action.</p></div><h4>My role was to connect the decisions.</h4><p>I combined direction for a small design team with hands on journey design, interfaces, prototypes and UX writing. Working across product, engineering and QA, I carried the access model through the screens and delivery review, so Guest, Freemium and Premium felt like parts of one product.</p></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">05 · <b>The outcome</b></span><h3>A clearer way in. Fewer players lost at entry.</h3></div><div class=\"cv__secBody\"><h4>More players made it past the first screen.</h4><div class=\"cv__stat\"><div class=\"cv__statLabel\">Average entry bounce · v1.1.98 → v1.2.15</div><div class=\"cv__statValue\">58.8 → 26.1%</div><p class=\"cv__statCap\">Bounce fell in every measured market. Across the seven-country comparison, the average dropped 32.7 percentage points, a 55.6% relative reduction.</p></div><h4>Lower entry bounce across all seven markets.</h4><div class=\"cv__chart\"><div class=\"cv__legend\"><span><i class=\"cv__key--a\"></i>Before · v1.1.98</span><span><i class=\"cv__key--b\"></i>After · v1.2.15</span></div><div class=\"cv__bar\"><div class=\"cv__barC\">Benin</div><div class=\"cv__barT\"><i style=\"--w:54.3%\"></i><i class=\"on\" style=\"--w:25.2%\"></i></div><div class=\"cv__barV\">54.3% → <b>25.2%</b></div></div><div class=\"cv__bar\"><div class=\"cv__barC\">Côte d’Ivoire</div><div class=\"cv__barT\"><i style=\"--w:63.7%\"></i><i class=\"on\" style=\"--w:34.9%\"></i></div><div class=\"cv__barV\">63.7% → <b>34.9%</b></div></div><div class=\"cv__bar\"><div class=\"cv__barC\">Ghana</div><div class=\"cv__barT\"><i style=\"--w:56%\"></i><i class=\"on\" style=\"--w:25.6%\"></i></div><div class=\"cv__barV\">56.0% → <b>25.6%</b></div></div><div class=\"cv__bar\"><div class=\"cv__barC\">Tunisia</div><div class=\"cv__barT\"><i style=\"--w:51.3%\"></i><i class=\"on\" style=\"--w:18.3%\"></i></div><div class=\"cv__barV\">51.3% → <b>18.3%</b></div></div><div class=\"cv__bar\"><div class=\"cv__barC\">Ethiopia</div><div class=\"cv__barT\"><i style=\"--w:68.2%\"></i><i class=\"on\" style=\"--w:38.7%\"></i></div><div class=\"cv__barV\">68.2% → <b>38.7%</b></div></div><div class=\"cv__bar\"><div class=\"cv__barC\">Kuwait</div><div class=\"cv__barT\"><i style=\"--w:50.7%\"></i><i class=\"on\" style=\"--w:12.2%\"></i></div><div class=\"cv__barV\">50.7% → <b>12.2%</b></div></div><div class=\"cv__bar\"><div class=\"cv__barC\">Pakistan</div><div class=\"cv__barT\"><i style=\"--w:67.4%\"></i><i class=\"on\" style=\"--w:27.7%\"></i></div><div class=\"cv__barV\">67.4% → <b>27.7%</b></div></div></div><p class=\"cv__note\">Entry bounce by market · v1.1.98 → v1.2.15 · lower is better. The headline averages the seven country rates equally. Entry bounce measures splash users who did not reach MainActivity; the comparison covers the release as a whole.</p><div class=\"cv__evs\"><button class=\"cv__ev\" type=\"button\" data-ev=\"bounce\" data-cap=\"Results report\">Results report <svg viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9 9 3\"></path><path d=\"M4.2 3H9v4.8\"></path></svg></button></div><h4>Better entry created room for value.</h4><p>Players could explore before paying. As the free experience opened up, we also saw growth in subscriptions and active usage.</p><h4>The next challenge remained visible.</h4><p>Ethiopia’s later bounce rate was still 38.7%, compared with 12.2% in Kuwait. The average improved, but the market differences showed why the next iteration needed a closer look at local conditions.</p></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">06 · <b>The takeaway</b></span><h3>Design for the player’s reality.</h3></div><div class=\"cv__secBody\"><h4>The first meaningful experience is the promise you have to keep.</h4><p>Every request before value spends a player’s patience.</p><p>This work changed how I judge a first experience. Asset weight, setup, permission timing and paid access all shape whether someone gets to enjoy the product. My responsibility as a design lead is to connect those decisions, and to make the trade-offs around the player’s reality, from the first download to the decision to subscribe.</p></div></section><section class=\"cv__sec cv__sec--full\"><div class=\"cv__secBody\"><div class=\"cv__gal\"><h4 class=\"cv__galTitle\">Exscape Design Showcase<span class=\"cv__galSub\">*in no particular order</span></h4><div class=\"cv__galTrack\" tabindex=\"0\" role=\"group\" aria-label=\"Exscape screens\"><img src=\"{{A}}img/show-01.webp\" alt=\"Home for a registered player, led by the Weekly Quest card with categories and Top Games below\" loading=\"lazy\"><img src=\"{{A}}img/show-02.webp\" alt=\"Registration sheet over a game, offering Exscape Premium or Continue Free\" loading=\"lazy\"><img src=\"{{A}}img/show-03.webp\" alt=\"Guest home with the Strike Force hero, Starter League banner and Top 10 Games\" loading=\"lazy\"><img src=\"{{A}}img/show-04.webp\" alt=\"Spin the Wheel daily rewards screen with the prize wheel on a podium\" loading=\"lazy\"><img src=\"{{A}}img/show-05.webp\" alt=\"Choose Your Plan: payment options, wallets, and daily, weekly and monthly tiers\" loading=\"lazy\"><img src=\"{{A}}img/show-06.webp\" alt=\"Rewards marketplace showing a points balance and products to redeem\" loading=\"lazy\"><img src=\"{{A}}img/show-07.webp\" alt=\"Marketplace product detail for an iPhone 14 Pro Max with the points still needed\" loading=\"lazy\"><img src=\"{{A}}img/show-08.webp\" alt=\"Previous Winners, grouped by month with prizes won\" loading=\"lazy\"><img src=\"{{A}}img/show-09.webp\" alt=\"Drift Drive game detail with rating, competition timer and leaderboard\" loading=\"lazy\"><img src=\"{{A}}img/show-10.webp\" alt=\"Monthly leaderboard with the top three prizes and the player's own rank\" loading=\"lazy\"><img src=\"{{A}}img/show-11.webp\" alt=\"The You tab, listing the player's rank in each game they have played\" loading=\"lazy\"><img src=\"{{A}}img/show-12.webp\" alt=\"Points explainer: the top twenty players in each game earn points weekly\" loading=\"lazy\"><img src=\"{{A}}img/show-13.webp\" alt=\"Monthly leaderboard with player countries and avatar frames\" loading=\"lazy\"><img src=\"{{A}}img/show-14.webp\" alt=\"Player profile with rank, points, medal counts and an activity feed\" loading=\"lazy\"><img src=\"{{A}}img/show-15.webp\" alt=\"Pirate Island explainer: collectibles and what each is worth in points\" loading=\"lazy\"><img src=\"{{A}}img/show-16.webp\" alt=\"Home with the Play and Win banner and a daily streak check-in\" loading=\"lazy\"><img src=\"{{A}}img/show-17.webp\" alt=\"End-of-game result with score, current rank and sharing options\" loading=\"lazy\"><img src=\"{{A}}img/show-18.webp\" alt=\"Points system update announcing a thousandfold increase, before and after\" loading=\"lazy\"><img src=\"{{A}}img/show-19.webp\" alt=\"Starter League onboarding: three steps and the league leaderboard\" loading=\"lazy\"><img src=\"{{A}}img/show-20.webp\" alt=\"Register to keep earned rewards, listing the points and avatar at stake\" loading=\"lazy\"></div><div class=\"cv__galBar\"><button type=\"button\" data-gal=\"prev\" aria-label=\"Previous screens\" disabled=\"\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 5 8 12l7 7\"></path></svg></button><span class=\"cv__galCount\">1-4 / 20</span><button type=\"button\" data-gal=\"next\" aria-label=\"Next screens\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 5l7 7-7 7\"></path></svg></button></div></div></div></section>",
+   "docTitle": "Exscape - Sonu Jose Mathew"
+  },
+  "salem": {
+   "eyebrow": "Service design case study · Dubai Health Authority",
+   "title": "From paper<br>to one system.",
+   "lede": "A complete digital transformation of DHA’s mandatory medical fitness journey. An essential step for Dubai residency,<br class=\"salem-desktop-break\"> connecting every service touchpoint into one seamless ecosystem and fast tracking the VIP experience through Smart Salem.",
+   "read": "7 minute read · Research to delivery",
+   "screens": [
+    [
+     "{{A}}img/sal-k-language.webp",
+     "Smart Salem kiosk language selection in English and Arabic"
+    ],
+    [
+     "{{A}}img/sal-k-scan.webp",
+     "Smart Salem kiosk Emirates ID and passport scanning"
+    ],
+    [
+     "{{A}}img/sal-k-welcome.webp",
+     "Smart Salem kiosk welcome screen, branded for the Dubai Health Authority"
+    ],
+    [
+     "{{A}}img/sal-k-category.webp",
+     "Smart Salem kiosk medical fitness service selection"
+    ],
+    [
+     "{{A}}img/sal-k-summary.webp",
+     "Smart Salem kiosk completed medical fitness application summary"
+    ]
+   ],
+   "meta": "Dubai Health Authority · Senior UI/UX Designer · 2015 to 2021",
+   "metrics": "<div class=\"cv__metric\"><div class=\"cv__metricV\">0</div><div class=\"cv__metricL\">Printed application handoffs in the redesigned journey</div><div class=\"cv__metricS\">Project outcome</div></div><div class=\"cv__metric\"><div class=\"cv__metricV\">30 <span>min</span></div><div class=\"cv__metricL\">Smart Salem VIP medical fitness journey</div><div class=\"cv__metricS\">Official service benchmark</div></div><div class=\"cv__metric\"><div class=\"cv__metricV\">94%</div><div class=\"cv__metricL\">Audit score against Dubai Smart Government guidelines</div><div class=\"cv__metricS\">Internal project audit</div></div>",
+   "facts": "<div><dt>My role</dt><dd>Senior UI/UX Designer · end to end product design, including front-end development in HTML, Sass and Bootstrap</dd></div><div><dt>Client</dt><dd>Dubai Health Authority · 2015 to 2021</dd></div><div><dt>Scope</dt><dd>Multi-portal healthcare service ecosystem, in English and Arabic</dd></div>",
+   "story": "<p class=\"cv__storyEyebrow\">The transformation story</p><h2 class=\"cv__storyH\">Redesigning a paper-based medical fitness service into a <em>30 minute</em> VIP journey.</h2><p class=\"cv__storyP\">The legacy journey moved printed applications between typing centres, clinics and operations. We designed coordinated portals where identity is captured once, data moves instead of paper, and every authorised role can see what happens next. Smart Salem then brought the whole VIP journey into 30 minutes.</p>",
+   "body": "<section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">01 · <b>The context</b></span><h3>A service every resident passes through.</h3></div><div class=\"cv__secBody\"><h4 class=\"cv__h4lead\">Every new visa and every renewal runs through Salem.</h4><p>Salem and Smart Salem are the Dubai Health Authority’s medical fitness systems, a required step in Dubai’s visa process. That makes the audience effectively everybody: every language background, every level of digital confidence, every device.</p><p>The legacy journey depended on printed applications moving between service providers and medical facilities. Every handoff introduced manual entry, physical storage, status uncertainty and repeated verification.</p><p>The work formed part of the UAE’s wider paperless transformation: replacing an in-person, document-heavy process with a connected digital service.</p><h4>My role: from field insight to a live service system.</h4><p>I worked across discovery, service architecture, interaction design and delivery, connecting frontline needs with a coherent bilingual product experience.</p><ul class=\"cv__list\"><li><strong>Discovery.</strong> Interviewed typing-centre employees and turned repeated manual entry into the central design opportunity.</li><li><strong>Service design.</strong> Mapped the application across applicants, typing centres, clinics, administrators and connected services.</li><li><strong>Product design.</strong> Designed the portals and the Smart Salem journey, from information architecture to detailed interface states.</li><li><strong>Delivery.</strong> Built the front end in HTML, Sass and Bootstrap for both English and Arabic, alongside prototyping and design-quality review, so the shipped interface matched the design.</li></ul></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">02 · <b>The problem</b></span><h3>The real problem was not a form. It was the work around it.</h3></div><div class=\"cv__secBody\"><blockquote class=\"cv__quote\"><p>“Scanning an Emirates ID should be enough. Re-entering every detail is the work we need the system to remove.”</p></blockquote><p>Research with typing-centre employees made the priority unmistakable. Applicant details already existed on authoritative identity documents, yet staff were expected to type them again. That repetition was slow, error-prone and frustrating.</p><h4>Paper made every step heavier.</h4><p>Each application was printed at a typing centre, carried by the applicant to a medical fitness centre, checked by hand, and then filed away in physical storage. A mistake on the form could mean reprinting and starting over. Papers could be misplaced between counters, and nobody could tell where an application stood without finding the person holding it. Pulling up an earlier record for a renewal meant searching through files, not a system.</p><div class=\"cv__finds\"><div class=\"cv__find\"><div class=\"cv__findN\">01 /</div><div><h5>Duplicate entry created avoidable risk.</h5><p>Names, dates, document numbers and contact details could be mistyped at the first point of service.</p></div></div><div class=\"cv__find\"><div class=\"cv__findN\">02 /</div><div><h5>Paper created invisible work.</h5><p>Printing, checking, carrying, filing and retrieving applications added effort without improving the medical outcome.</p></div></div><div class=\"cv__find\"><div class=\"cv__findN\">03 /</div><div><h5>Fragmented tools obscured accountability.</h5><p>Teams needed a shared view of where an application was, who owned the next action, and whether payment or screening was complete.</p></div></div></div><div class=\"cv__tradeoff\"><b>The design mandate</b><p>Capture identity once, move data instead of paper, and make progress visible to every authorised role.</p></div></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">03 · <b>The system</b></span><h3>One record. Many authorised views.</h3></div><div class=\"cv__secBody\"><h4 class=\"cv__h4lead\">A set of coordinated portals, not a single front end.</h4><p>Each actor needed to complete their part without breaking the flow. So the product was designed as connected portals over one application record, each an authorised view of the same service.</p><div class=\"cv__finds\"><div class=\"cv__find\"><div class=\"cv__findN\">01 /</div><div><h5>Intake · Typing-centre portal</h5><p>Scan identity, verify retrieved data, choose the appropriate package and submit without producing a paper application.</p></div></div><div class=\"cv__find\"><div class=\"cv__findN\">02 /</div><div><h5>Service · Applicant portal</h5><p>Clear service entry points, bilingual guidance, package selection, payment and terms in a coherent step-by-step experience.</p></div></div><div class=\"cv__find\"><div class=\"cv__findN\">03 /</div><div><h5>Care · Clinic portal</h5><p>Receive authorised applications, manage screening queues and record clinical outcomes against one application record.</p></div></div><div class=\"cv__find\"><div class=\"cv__findN\">04 /</div><div><h5>Operations · Administration and dashboards</h5><p>Configure services, manage exceptions, reconcile payments and monitor performance through role-based operational views.</p></div></div><div class=\"cv__find\"><div class=\"cv__findN\">05 /</div><div><h5>Premium · Smart Salem</h5><p>A guided self-service and VIP layer that compresses identity, biometrics, category, payment and check-in.</p></div></div></div><div class=\"cv__flow\"><div class=\"cv__flowRow\"><div class=\"cv__flowLabel\">Connected services</div><div class=\"cv__steps\"><span class=\"cv__step\">Emirates ID</span><span class=\"cv__step\">Passport</span><span class=\"cv__step\">Residency records</span><span class=\"cv__step\">GDRFA</span><span class=\"cv__step\">Payments</span><span class=\"cv__step\">Laboratory</span><span class=\"cv__step\">Radiology</span><span class=\"cv__step\">Email &amp; SMS</span></div></div></div></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">04 · <b>What we designed</b></span><h3>Designed around the decisions users actually make.</h3></div><div class=\"cv__secBody\"><h4 class=\"cv__h4lead\">Identify, verify, select, consent, pay and track.</h4><p>The new portal turns a complicated regulatory process into a legible sequence, one decision at a time.</p><h4>1 · Orient: start from the service, not the organisation chart.</h4><p>A clear entry experience separates medical fitness, occupational health and supporting services, so people can immediately choose the right path.</p><ul class=\"cv__list\"><li>Prominent service categories</li><li>Bilingual navigation and support</li><li>Accessible interaction controls</li></ul><figure class=\"cv__fig\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-home\" data-cap=\"Medical Fitness service home\"><img src=\"{{A}}img/sal-home.webp\" alt=\"Salem portal home with medical fitness, occupational health and other service categories\" loading=\"lazy\"></button><figcaption>Medical Fitness service home</figcaption></figure><h4>2 · Identify: scan once. Verify, don’t retype.</h4><p>People can begin with a residence permit, Emirates ID or passport. Retrieved information is presented for confirmation, preserving human oversight while removing repetitive data entry.</p><div class=\"cv__change\"><span>Retype every field</span><span aria-hidden=\"true\">→</span><b>Scan the document, then verify</b></div><ul class=\"cv__list\"><li>Multiple verified identity routes</li><li>Manual entry remains as a resilient fallback</li><li>Progressive disclosure keeps the form calm</li></ul><figure class=\"cv__fig\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-verify\" data-cap=\"Data verification and identity routes\"><img src=\"{{A}}img/sal-verify.webp\" alt=\"Salem data verification screen with Emirates ID, passport and permit routes\" loading=\"lazy\"></button><figcaption>Data verification and identity routes</figcaption></figure><div class=\"cv__tradeoff\"><b>The trade-off</b><p>Retrieval could have filled the application silently. We kept a confirmation step so a person still verifies what the system found, and kept manual entry for when a scan is not possible.</p></div><h4>3 · Choose: make speed, eligibility and cost comparable.</h4><p>Package options translate service urgency into understandable choices, revealing timing and price before the applicant commits.</p><ul class=\"cv__list\"><li>Regular and VIP packages in one comparison</li><li>Time to result expressed in plain language</li><li>Selection state remains visible</li></ul><figure class=\"cv__fig\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-package\" data-cap=\"Medical fitness package and urgency selection\"><img src=\"{{A}}img/sal-package.webp\" alt=\"Salem package selection screen showing service urgency options\" loading=\"lazy\"></button><figcaption>Medical fitness package and urgency selection</figcaption></figure><p class=\"cv__note\">Privacy by presentation: screens containing identifiable applicant records are left out of this case study. The experience is shown with blank or prototype data.</p></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">05 · <b>Smart Salem</b></span><h3>The whole journey, fast-tracked.</h3></div><div class=\"cv__secBody\"><h4 class=\"cv__h4lead\">A VIP service designed to complete in 30 minutes.</h4><p>Smart Salem brings identity retrieval, biometrics, category selection, payment and check-in into one guided flow, with near-zero administrative human intervention as the ambition.</p><figure class=\"cv__fig\"><img src=\"{{A}}img/sal-photo.webp\" alt=\"H.H. Sheikh Hamdan bin Mohammed, Crown Prince of Dubai, watching a Smart Salem kiosk demonstration\" loading=\"lazy\"><figcaption>H.H. Sheikh Hamdan bin Mohammed, Crown Prince of Dubai, experiencing Smart Salem.</figcaption></figure><dl class=\"cv__measure\"><div><dt>Medical fitness journey</dt><dd>30 min</dd></div><div><dt>Administrative intervention · ambition</dt><dd>≈ 0</dd></div><div><dt>Document scan to summary</dt><dd>6 steps</dd></div><div><dt>Languages at entry</dt><dd>2</dd></div></dl><p class=\"cv__note\">Public figures: <a href=\"https://mediaoffice.ae/en/news/2020/feb/23-02/smart-salem-medical-fitness-center\" target=\"_blank\" rel=\"noopener\">Smart Salem launch, Dubai Media Office</a> · <a href=\"https://mediaoffice.ae/en/news/2020/September/02-09/DHA\" target=\"_blank\" rel=\"noopener\">Salem system integration, Dubai Media Office</a> · <a href=\"https://dubaihealth.ae/medical-fitness-centers\" target=\"_blank\" rel=\"noopener\">Medical fitness centres, Dubai Health</a> · <a href=\"https://smartsalem.ae/\" target=\"_blank\" rel=\"noopener\">Smart Salem</a></p><h4>An assisted self-service flow.</h4><p>Every screen answers three questions: what is happening, what should I do next, and how far have I progressed?</p><div class=\"cv__gal\"><div class=\"cv__galTrack\" tabindex=\"0\" role=\"group\" aria-label=\"Smart Salem kiosk journey\"><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-k-welcome\" data-cap=\"01 · Welcome\" data-w=\"420\"><img src=\"{{A}}img/sal-k-welcome.webp\" alt=\"Smart Salem welcome screen\" loading=\"lazy\"></button><figcaption><b>01 · Welcome</b>Establish trust and service identity.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-k-language\" data-cap=\"02 · Language\" data-w=\"420\"><img src=\"{{A}}img/sal-k-language.webp\" alt=\"Smart Salem language selection screen\" loading=\"lazy\"></button><figcaption><b>02 · Language</b>Choose English or Arabic.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-k-scan\" data-cap=\"03 · Document scan\" data-w=\"420\"><img src=\"{{A}}img/sal-k-scan.webp\" alt=\"Smart Salem passport and Emirates ID scanning instructions\" loading=\"lazy\"></button><figcaption><b>03 · Document scan</b>Retrieve applicant information.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-k-bio\" data-cap=\"04 · Biometrics\" data-w=\"420\"><img src=\"{{A}}img/sal-k-bio.webp\" alt=\"Smart Salem biometric capture guidance\" loading=\"lazy\"></button><figcaption><b>04 · Biometrics</b>Guide the applicant to the camera.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-k-contact\" data-cap=\"05 · Contact\" data-w=\"420\"><img src=\"{{A}}img/sal-k-contact.webp\" alt=\"Smart Salem contact confirmation screen with prototype data\" loading=\"lazy\"></button><figcaption><b>05 · Contact</b>Confirm retrieved details.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-k-category\" data-cap=\"06 · Category\" data-w=\"420\"><img src=\"{{A}}img/sal-k-category.webp\" alt=\"Smart Salem occupational health category screen with prototype data\" loading=\"lazy\"></button><figcaption><b>06 · Category</b>Select the professional service.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-k-payment\" data-cap=\"07 · Payment\" data-w=\"420\"><img src=\"{{A}}img/sal-k-payment.webp\" alt=\"Smart Salem payment summary screen\" loading=\"lazy\"></button><figcaption><b>07 · Payment</b>Show the total and fee breakdown.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-k-summary\" data-cap=\"08 · Summary\" data-w=\"420\"><img src=\"{{A}}img/sal-k-summary.webp\" alt=\"Smart Salem successful check-in screen with prototype data\" loading=\"lazy\"></button><figcaption><b>08 · Summary</b>Confirm check-in and the next location.</figcaption></figure></div><div class=\"cv__galBar\"><button type=\"button\" data-gal=\"prev\" aria-label=\"Previous screens\" disabled=\"\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 5 8 12l7 7\"></path></svg></button><span class=\"cv__galCount\">1-4 / 8</span><button type=\"button\" data-gal=\"next\" aria-label=\"Next screens\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 5l7 7-7 7\"></path></svg></button></div></div><h4>Three principles held every screen together.</h4><div class=\"cv__flow\"><div class=\"cv__states\"><div class=\"cv__state\"><span class=\"cv__stateWhen\">01 · Hardware-aware</span><span class=\"cv__stateName\">Instructions match the machine.</span><p>Scanner slots, camera position and physical actions are illustrated at the moment of need.</p></div><div class=\"cv__state\"><span class=\"cv__stateWhen\">02 · State-aware</span><span class=\"cv__stateName\">Progress is always visible.</span><p>A persistent stepper shows completed, current and upcoming actions throughout the journey.</p></div><div class=\"cv__state\"><span class=\"cv__stateWhen\">03 · Decision-aware</span><span class=\"cv__stateName\">Review before commitment.</span><p>Contact details, category and fee breakdowns are confirmed before payment and check-in.</p></div></div></div></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">06 · <b>The outcome</b></span><h3>Transformation, measured honestly.</h3></div><div class=\"cv__secBody\"><h4 class=\"cv__h4lead\">The biggest gains happened across the service chain, not on a single screen.</h4><p>The redesign changed how data was captured, routed, reviewed and returned. Exact figures are shown only where supported; directional outcomes describe observed workflow improvements.</p><div class=\"cv__tableWrap\"><table class=\"cv__table cv__table--wide\"><thead><tr><th>Service KPI</th><th>Before</th><th>After</th><th>Direction</th></tr></thead><tbody><tr><td>Application medium</td><td>Printed forms and physical handoffs</td><td class=\"is-after\">End to end digital application record</td><td><span class=\"cv__dir\">Eliminated</span></td></tr><tr><td>Identity capture</td><td>Staff retyped applicant details field by field</td><td class=\"is-after\">Scan Emirates ID or passport, then retrieve available data</td><td><span class=\"cv__dir\">Reduced</span></td></tr><tr><td>Journey time</td><td>Multiple counters, queues and manual processing</td><td class=\"is-after\">Smart Salem VIP journey completed in 30 minutes</td><td><span class=\"cv__dir\">Faster</span></td></tr><tr><td>Human intervention</td><td>Manual intervention across administrative steps</td><td class=\"is-after\">AI- and IoT-enabled service with near-zero intervention</td><td><span class=\"cv__dir\">Reduced</span></td></tr><tr><td>Result delivery</td><td>Manual follow-up and disconnected results</td><td class=\"is-after\">Electronic blood and X-ray result exchange</td><td><span class=\"cv__dir\">Digitised</span></td></tr><tr><td>Operational visibility</td><td>Status dispersed across people and paperwork</td><td class=\"is-after\">Role-based queues, dashboards and shared status</td><td><span class=\"cv__dir\">Increased</span></td></tr></tbody></table></div><h4>Going paperless, for people and for the planet.</h4><p>Removing the printed application was more than an efficiency gain. Every application that stays digital avoids the paper, ink and toner it would have consumed, the journeys to carry it between counters, and the archive needed to store it for years. In a service every resident passes through, that saving repeats with every new visa and every renewal.</p><div class=\"cv__stat cv__stat--green\"><div class=\"cv__statLabel\">Dubai Paperless Strategy · 2018 to 2021</div><div class=\"cv__statValue\">336M</div><p class=\"cv__statCap\">Sheets of paper saved as all 45 Dubai government entities went fully paperless. Salem’s move away from printed applications was part of that same shift.</p><p class=\"cv__statFoot\">City-wide figure, not a Salem-specific measurement. Source: <a href=\"https://gulfnews.com/uae/environment/dubai-becomes-worlds-first-paperless-government-saves-over-336-million-papers-1.84328648\" target=\"_blank\" rel=\"noopener\">Gulf News</a>.</p></div><ul class=\"cv__list\"><li><strong>Fewer trees, less water and energy.</strong> Paper production draws on all three; an application that is never printed needs none of them.</li><li><strong>No ink, toner or printer waste.</strong> Typing centres no longer print, reprint and discard forms.</li><li><strong>Fewer journeys.</strong> Applications and blood and X-ray results travel electronically instead of being carried or collected.</li><li><strong>No physical archive.</strong> No storage rooms, manual filing or eventual disposal of old paperwork.</li></ul></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">07 · <b>Accessibility</b></span><h3>Accessibility as a requirement.</h3></div><div class=\"cv__secBody\"><h4 class=\"cv__h4lead\">A public service everyone must use has to work for everyone.</h4><p>Accessibility was designed in from the outset, not audited in at the end. For a service every resident depends on, accessible and inclusive design is the baseline it is judged against.</p><div class=\"cv__stat\"><div class=\"cv__statLabel\">Internal audit · Dubai Smart Government guidelines</div><div class=\"cv__statValue\">94%</div><p class=\"cv__statCap\">Audit score for the Salem platform against Dubai Smart Government guidelines.</p></div><ul class=\"cv__list\"><li>Text sizing, contrast and read-aloud controls within reach on every screen</li><li>Full English and Arabic experiences, designed together</li><li>Accessible interaction controls throughout the application journey</li></ul><figure class=\"cv__fig\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-a11y\" data-cap=\"Accessibility controls\"><img src=\"{{A}}img/sal-a11y.webp\" alt=\"Salem portal with the accessibility controls open\" loading=\"lazy\"></button><figcaption>Accessibility controls, open on the portal home.</figcaption></figure></div></section><section class=\"cv__sec\"><div class=\"cv__secHead\"><span class=\"cv__num\">08 · <b>The takeaway</b></span><h3>We did not simply digitise the paper.</h3></div><div class=\"cv__secBody\"><h4 class=\"cv__h4lead\">We redesigned the service.</h4><p>The result is a connected operating model that reduces clerical effort, gives every role a clearer next action, and creates a premium path without fragmenting the underlying system.</p><div class=\"cv__flow\"><div class=\"cv__states\"><div class=\"cv__state\"><span class=\"cv__stateWhen\">Design for the source</span><span class=\"cv__stateName\">Retrieve, then verify.</span><p>Retrieve trusted data where it already exists, then ask people to verify it.</p></div><div class=\"cv__state\"><span class=\"cv__stateWhen\">Design for the handoff</span><span class=\"cv__stateName\">Move the record, not the paper.</span><p>A transformation succeeds when the record moves cleanly between organisations and roles.</p></div><div class=\"cv__state\"><span class=\"cv__stateWhen\">Design for operations</span><span class=\"cv__stateName\">The back office is product too.</span><p>Dashboards, exceptions and service recovery are part of the product, not afterthoughts.</p></div></div></div></div></section><section class=\"cv__sec cv__sec--full\"><div class=\"cv__secBody\"><div class=\"cv__gal\"><h4 class=\"cv__galTitle\">Salem Design Showcase<span class=\"cv__galSub\">Production screens, shown without applicant data</span></h4><div class=\"cv__galTrack cv__galTrack--wide\" tabindex=\"0\" role=\"group\" aria-label=\"Salem portal screens\"><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-login\" data-cap=\"Secure access\"><img src=\"{{A}}img/sal-login.webp\" alt=\"Salem secure login page\" loading=\"lazy\"></button><figcaption><b>Secure access</b>Role-based entry to the Salem service ecosystem.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-idscan\" data-cap=\"Identity-led application\"><img src=\"{{A}}img/sal-idscan.webp\" alt=\"Salem Emirates ID scan application route\" loading=\"lazy\"></button><figcaption><b>Identity-led application</b>Scanning replaces repeated transcription, while manual entry remains available.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-packages\" data-cap=\"Package selection\"><img src=\"{{A}}img/sal-packages.webp\" alt=\"Salem medical fitness package selection\" loading=\"lazy\"></button><figcaption><b>Package selection</b>Applicants choose the right service level before progressing.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-terms\" data-cap=\"Consent in context\"><img src=\"{{A}}img/sal-terms.webp\" alt=\"Salem terms and conditions screen\" loading=\"lazy\"></button><figcaption><b>Consent in context</b>Terms appear as a dedicated, reviewable step before payment.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-occupational\" data-cap=\"Occupational health\"><img src=\"{{A}}img/sal-occupational.webp\" alt=\"Salem occupational health services page\" loading=\"lazy\"></button><figcaption><b>Occupational health</b>The same product language extends across related screening services.</figcaption></figure><figure class=\"cv__slide\"><button class=\"cv__zoom\" type=\"button\" data-ev=\"sal-support\" data-cap=\"Supporting services\"><img src=\"{{A}}img/sal-support.webp\" alt=\"Salem supporting services dashboard\" loading=\"lazy\"></button><figcaption><b>Supporting services</b>Payment enquiries, upgrades, refunds, downloads and status checks.</figcaption></figure></div><div class=\"cv__galBar\"><button type=\"button\" data-gal=\"prev\" aria-label=\"Previous screens\" disabled=\"\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 5 8 12l7 7\"></path></svg></button><span class=\"cv__galCount\">1-2 / 6</span><button type=\"button\" data-gal=\"next\" aria-label=\"Next screens\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 5l7 7-7 7\"></path></svg></button></div></div></div></section>",
+   "docTitle": "Salem & Smart Salem - Sonu Jose Mathew"
+  }
+ },
+ "more": {
+  "smartrate": {
+   "title": "Smart Rate",
+   "meta": "Concept app · Property ratings · UAE",
+   "lede": "A mobile concept that lets UAE residents rate the towers they live in — access to transport, cleanliness, nearby amenities and honest reviews — so the next tenant can judge a building by more than its listing photos.",
+   "facts": [
+    [
+     "Type",
+     "Concept / mockup project"
+    ],
+    [
+     "Platform",
+     "iOS &amp; Android"
+    ],
+    [
+     "Audience",
+     "UAE residents and tenants"
+    ],
+    [
+     "Scope",
+     "Product concept, UX, UI, brand mark"
+    ]
+   ],
+   "secs": [
+    {
+     "h": "The idea",
+     "q": "Rate the building, not just the apartment.",
+     "ps": [
+      "Most people in the UAE rent, and many move every year or two. Listings show price, floor plan and flattering photos, but say nothing about what living in a tower is actually like: how easy it is to reach the metro, how well the building is kept, what is within walking distance.",
+      "Smart Rate turns that knowledge into shared ratings. Residents score a tower on clear criteria and leave a written review, and anyone searching can compare buildings on the things a listing leaves out."
+     ],
+     "phones": [],
+     "marks": [],
+     "shots": [],
+     "other": 2
+    },
+    {
+     "h": "Getting in",
+     "q": "Splash, login and sign-up.",
+     "ps": [
+      "A short, familiar entry: sign in with email or a social account, or register with name, email, UAE mobile number and password. The brand mark carries the first screen on its own."
+     ],
+     "phones": [
+      "<figure class=\"phone rv\"><img src=\"{{A}}img/sr-splash.webp\" alt=\"Smart Rate Splash screen\" loading=\"lazy\" decoding=\"async\" width=\"640\" height=\"1387\"><figcaption><b>Splash</b><span>Brand mark on launch.</span></figcaption></figure>",
+      "<figure class=\"phone rv\"><img src=\"{{A}}img/sr-login.webp\" alt=\"Smart Rate Login screen\" loading=\"lazy\" decoding=\"async\" width=\"640\" height=\"1387\"><figcaption><b>Login</b><span>Email or social sign-in.</span></figcaption></figure>",
+      "<figure class=\"phone rv\"><img src=\"{{A}}img/sr-register.webp\" alt=\"Smart Rate Registration screen\" loading=\"lazy\" decoding=\"async\" width=\"640\" height=\"1387\"><figcaption><b>Registration</b><span>Name, email, UAE mobile, password.</span></figcaption></figure>"
+     ],
+     "marks": [],
+     "shots": [],
+     "other": 2
+    },
+    {
+     "h": "Finding a tower",
+     "q": "Location-first discovery and search.",
+     "ps": [
+      "The home screen starts from where you are. Recently added properties, neighbourhood filters such as Business Bay and Jumeirah Lake Towers, and a nearby list give every tower the same compact card: overall rating, area, year built and distance.",
+      "Search keeps that card format, so results and popular properties in the neighbourhood read the same way and can be compared at a glance."
+     ],
+     "phones": [
+      "<figure class=\"phone rv\"><img src=\"{{A}}img/sr-home.webp\" alt=\"Smart Rate Home screen\" loading=\"lazy\" decoding=\"async\" width=\"640\" height=\"1387\"><figcaption><b>Home</b><span>Nearby, recently added and neighbourhoods.</span></figcaption></figure>",
+      "<figure class=\"phone rv\"><img src=\"{{A}}img/sr-search.webp\" alt=\"Smart Rate Search screen\" loading=\"lazy\" decoding=\"async\" width=\"640\" height=\"1387\"><figcaption><b>Search</b><span>Results and popular properties nearby.</span></figcaption></figure>"
+     ],
+     "marks": [],
+     "shots": [],
+     "other": 3
+    },
+    {
+     "h": "Rating a tower",
+     "q": "Criteria, scores and reviews on one screen.",
+     "ps": [
+      "The property page leads with the overall score and review count, then breaks the rating into criteria: accessibility by car, bus, tram and metro, a cleanliness score, and nearby amenities — hotels, hospitals, schools, gym, parking and pool.",
+      "Resident reviews follow, and a single Add Review action closes the loop so every visitor can become a contributor."
+     ],
+     "phones": [
+      "<figure class=\"phone rv\"><img src=\"{{A}}img/sr-detail.webp\" alt=\"Smart Rate Property view screen\" loading=\"lazy\" decoding=\"async\" width=\"640\" height=\"1387\"><figcaption><b>Property view</b><span>Score, criteria, amenities and reviews.</span></figcaption></figure>"
+     ],
+     "marks": [],
+     "shots": [],
+     "other": 3
+    }
+   ]
+  },
+  "thetist": {
+   "title": "TheTist",
+   "meta": "Tarang BPC · Senior Web Designer · 2011–13",
+   "lede": "Web and brand design across marketing and product, delivering responsive sites and high-traffic web applications for over 500,000 users.",
+   "facts": [
+    [
+     "Role",
+     "Senior Web Designer"
+    ],
+    [
+     "Years",
+     "2011–13"
+    ],
+    [
+     "Scope",
+     "Web design, front-end, campaign assets"
+    ]
+   ],
+   "secs": [
+    {
+     "h": "The work",
+     "q": "Designed and built, not handed over.",
+     "ps": [
+      "Static and dynamic sites built for performance, responsiveness and cross-browser compatibility, in a period when those three still pulled against each other. I designed the pages and then built them with the developers rather than handing over a flat file."
+     ],
+     "phones": [],
+     "marks": [],
+     "shots": [],
+     "other": 1
+    },
+    {
+     "h": "What it taught me",
+     "q": "Traffic is an editor.",
+     "ps": [
+      "High traffic punishes decoration. The pages that survived were the ones where every element earned its bytes, and that is still how I start a layout."
+     ],
+     "phones": [],
+     "marks": [],
+     "shots": [],
+     "other": 1
+    },
+    {
+     "h": "Screens",
+     "q": "Marketing site, product and campaign work.",
+     "ps": [],
+     "phones": [],
+     "marks": [],
+     "shots": [
+      {
+       "cls": "shot rv shot--wide",
+       "label": "Marketing site",
+       "cap": "Home and landing pages.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--wide",
+       "label": "Web application",
+       "cap": "The authenticated product surface.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--square",
+       "label": "Campaign assets",
+       "cap": "Posters and launch visuals.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--square",
+       "label": "Responsive views",
+       "cap": "The same pages at phone widths.",
+       "img": null
+      }
+     ],
+     "other": 1
+    }
+   ]
+  },
+  "music": {
+   "title": "Music Platform",
+   "meta": "Streaming · Product Designer · 2019–21",
+   "lede": "Listening, library and discovery for a music product, designed mobile-first and carried across to the web player.",
+   "facts": [
+    [
+     "Role",
+     "Product Designer"
+    ],
+    [
+     "Years",
+     "2019–21"
+    ],
+    [
+     "Platforms",
+     "iOS, Android, web"
+    ]
+   ],
+   "secs": [
+    {
+     "h": "The problem",
+     "q": "Catalogue is the product.",
+     "ps": [
+      "Browse surfaces have to carry a lot of artwork without the controls losing their hierarchy. Density was the whole design problem."
+     ],
+     "phones": [],
+     "marks": [],
+     "shots": [],
+     "other": 1
+    },
+    {
+     "h": "The work",
+     "q": "One product across three platforms.",
+     "ps": [
+      "Player controls, queue and now-playing states, plus the artwork-led browse and search surfaces. A shared type and spacing scale kept the phone and the web player recognisably one product rather than two."
+     ],
+     "phones": [],
+     "marks": [],
+     "shots": [],
+     "other": 1
+    },
+    {
+     "h": "Screens",
+     "q": "Player, browse and the shared components.",
+     "ps": [],
+     "phones": [],
+     "marks": [],
+     "shots": [
+      {
+       "cls": "shot rv shot--tall",
+       "label": "Now playing",
+       "cap": "Player and queue on mobile.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--tall",
+       "label": "Browse",
+       "cap": "Artwork-led discovery.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--wide",
+       "label": "Web player",
+       "cap": "The same model at desktop width.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--wide",
+       "label": "Components",
+       "cap": "Controls, cards and states.",
+       "img": null
+      }
+     ],
+     "other": 1
+    }
+   ]
+  },
+  "meta": {
+   "title": "Metaverse",
+   "meta": "Web3 · 3D experience · 2022",
+   "lede": "Interface design for a 3D virtual space: wayfinding, avatar and inventory surfaces laid over a real-time environment.",
+   "facts": [
+    [
+     "Role",
+     "Product Designer"
+    ],
+    [
+     "Year",
+     "2022"
+    ],
+    [
+     "Context",
+     "Real-time 3D"
+    ]
+   ],
+   "secs": [
+    {
+     "h": "The constraint",
+     "q": "The UI never controls its own background.",
+     "ps": [
+      "Anything can be behind a panel at any moment, at any brightness, moving. Fixed colours fail immediately."
+     ],
+     "phones": [],
+     "marks": [],
+     "shots": [],
+     "other": 1
+    },
+    {
+     "h": "The answer",
+     "q": "Scrims and fixed anchors.",
+     "ps": [
+      "A consistent scrim system and a fixed set of anchor positions, so every panel earns its own contrast against whatever is behind it and never appears somewhere the user has not already learned to look."
+     ],
+     "phones": [],
+     "marks": [],
+     "shots": [],
+     "other": 1
+    },
+    {
+     "h": "Screens",
+     "q": "In-world surfaces and the scrim tests.",
+     "ps": [],
+     "phones": [],
+     "marks": [],
+     "shots": [
+      {
+       "cls": "shot rv shot--wide",
+       "label": "In-world HUD",
+       "cap": "Wayfinding and status over the live scene.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--wide",
+       "label": "Avatar",
+       "cap": "Customisation and identity.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--square",
+       "label": "Inventory",
+       "cap": "Holdings and assets.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--square",
+       "label": "Scrim system",
+       "cap": "Panels tested against bright and dark scenes.",
+       "img": null
+      }
+     ],
+     "other": 1
+    }
+   ]
+  },
+  "gov": {
+   "title": "Government Services",
+   "meta": "Dubai Police, Ministry of Labour · Public sector · 2015–21",
+   "lede": "Portals, service journeys and proposals across public-sector digital transformation programmes, in English and Arabic.",
+   "facts": [
+    [
+     "Role",
+     "Senior UI/UX Designer"
+    ],
+    [
+     "Years",
+     "2015–21"
+    ],
+    [
+     "Standards",
+     "Dubai Smart Government, WCAG"
+    ]
+   ],
+   "secs": [
+    {
+     "h": "The problem",
+     "q": "Nobody fills in a government form by choice.",
+     "ps": [
+      "A resident is rarely doing it in their first language, and usually cannot tell how much is left. Long multi-step applications fail on exactly that."
+     ],
+     "phones": [],
+     "marks": [],
+     "shots": [],
+     "other": 1
+    },
+    {
+     "h": "The work",
+     "q": "Bilingual, accessible, and honest about progress.",
+     "ps": [
+      "English and Arabic layouts where the mirrored direction was designed, not flipped. Accessible forms, and progress that states where you are and what is still outstanding. Delivered against Dubai Smart Government guidelines."
+     ],
+     "phones": [],
+     "marks": [],
+     "shots": [],
+     "other": 1
+    },
+    {
+     "h": "Screens",
+     "q": "Portal, application flow and the Arabic mirror.",
+     "ps": [],
+     "phones": [],
+     "marks": [],
+     "shots": [
+      {
+       "cls": "shot rv shot--wide",
+       "label": "Service portal",
+       "cap": "Entry point and service directory.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--wide",
+       "label": "Application flow",
+       "cap": "A multi-step form with real progress.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--square",
+       "label": "Arabic layout",
+       "cap": "The right-to-left mirror.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--tall",
+       "label": "Mobile",
+       "cap": "The same journey on a phone.",
+       "img": null
+      }
+     ],
+     "other": 1
+    }
+   ]
+  },
+  "ent": {
+   "title": "Enterprise & Banking",
+   "meta": "Dubai Islamic Bank, DIFC, GSK, beIN · Enterprise · 2015–now",
+   "lede": "Dashboards, internal tools and marketing surfaces for banking, finance and enterprise clients.",
+   "facts": [
+    [
+     "Role",
+     "Lead / Senior Designer"
+    ],
+    [
+     "Years",
+     "2015–now"
+    ],
+    [
+     "Sectors",
+     "Banking, finance, pharma, media"
+    ]
+   ],
+   "secs": [
+    {
+     "h": "The work",
+     "q": "Systems, mostly.",
+     "ps": [
+      "Shared components, data tables that survive real volumes rather than the twelve tidy rows of a mockup, and documentation so the patterns outlive the project that paid for them."
+     ],
+     "phones": [],
+     "marks": [],
+     "shots": [],
+     "other": 1
+    },
+    {
+     "h": "Why it matters",
+     "q": "Nobody chose these tools.",
+     "ps": [
+      "Internal tools are used all day by people who did not pick them. Small frictions compound into hours, which is the clearest case for design there is."
+     ],
+     "phones": [],
+     "marks": [],
+     "shots": [],
+     "other": 1
+    },
+    {
+     "h": "Screens",
+     "q": "Dashboards, tables and the shared library.",
+     "ps": [],
+     "phones": [],
+     "marks": [],
+     "shots": [
+      {
+       "cls": "shot rv shot--wide",
+       "label": "Dashboard",
+       "cap": "Overview and key figures.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--wide",
+       "label": "Data table",
+       "cap": "Filtering, sorting and density at volume.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--square",
+       "label": "Components",
+       "cap": "The shared library.",
+       "img": null
+      },
+      {
+       "cls": "shot rv shot--square",
+       "label": "Marketing",
+       "cap": "Client-facing surfaces.",
+       "img": null
+      }
+     ],
+     "other": 1
+    }
+   ]
+  },
+  "branding": {
+   "title": "From product idea to memorable identity",
+   "meta": "",
+   "lede": "Every project began with a business idea that needed a face, something people could recognize, trust and remember. I translated each product’s purpose, audience and personality into a distinctive visual mark, then shaped it to work across interfaces, app icons, social platforms and larger brand moments. This collection shows how I connect strategy, storytelling and visual craft to build brands ready for the real world.",
+   "facts": [
+    [
+     "Discipline",
+     "Logo &amp; brandmark design"
+    ],
+    [
+     "Years",
+     "2020–now"
+    ],
+    [
+     "Sectors",
+     "Gaming, crypto, blockchain, proptech, technology, entertainment"
+    ]
+   ],
+   "secs": [
+    {
+     "h": "Selected marks",
+     "q": "Distinctive marks created for digital first brands across gaming, blockchain, software and entertainment.",
+     "ps": [],
+     "phones": [],
+     "marks": [
+      {
+       "src": "{{A}}img/brand-exscape.webp",
+       "alt": "Exscape logo",
+       "name": "Exscape",
+       "note": "Gaming platform"
+      },
+      {
+       "src": "{{A}}img/brand-bigkoin.webp",
+       "alt": "Bigkoin logo",
+       "name": "Bigkoin",
+       "note": "Crypto"
+      },
+      {
+       "src": "{{A}}img/brand-dreamscript.webp",
+       "alt": "Dreamscript logo",
+       "name": "Dreamscript",
+       "note": "Technology"
+      },
+      {
+       "src": "{{A}}img/brand-smartrate.webp",
+       "alt": "Smart Rate logo",
+       "name": "Smart Rate",
+       "note": "Property rating app"
+      },
+      {
+       "src": "{{A}}img/brand-eklectic.webp",
+       "alt": "Eklectic logo",
+       "name": "Eklectic",
+       "note": "Technology"
+      },
+      {
+       "src": "{{A}}img/brand-tbe.webp",
+       "alt": "Tbe Entertainments logo",
+       "name": "Tbe Entertainments",
+       "note": "Entertainment"
+      },
+      {
+       "src": "{{A}}img/brand-certly.webp",
+       "alt": "Certly logo",
+       "name": "Certly",
+       "note": "Blockchain"
+      },
+      {
+       "src": "{{A}}img/brand-pulseworld.webp",
+       "alt": "Pulse World logo",
+       "name": "Pulse World",
+       "note": "Metaverse"
+      }
+     ],
+     "shots": [],
+     "other": 1
+    }
+   ]
+  }
+ },
+ "moreIndex": {
+  "h": "More work, and the marks behind it.",
+  "lede": "Fifteen years does not fit into four cards. These are the other projects worth\n      showing — product, web and public-sector work — plus the identity\n      design that runs alongside all of it. Each one opens on its own page.",
+  "note": "✶ Detailed case studies live on the three featured projects; these are summaries.",
+  "rows": [
+   {
+    "href": "#more/smartrate",
+    "name": "Smart Rate",
+    "meta": "Property rating app · UAE · Concept",
+    "html": "<li class=\"more__row mo-in\" style=\"--i:3\">\n          <a class=\"more__btn\" href=\"#more/smartrate\">\n            <span class=\"more__idx\">01</span>\n            <span class=\"more__name\">Smart Rate</span>\n            <span class=\"more__meta\">Property rating app · UAE <span class=\"more__yr\">· Concept</span"
+   },
+   {
+    "href": "#more/thetist",
+    "name": "TheTist",
+    "meta": "Tarang BPC · Web & brand · 2011 - 13",
+    "html": "<li class=\"more__row mo-in\" style=\"--i:4\">\n          <a class=\"more__btn\" href=\"#more/thetist\">\n            <span class=\"more__idx\">02</span>\n            <span class=\"more__name\">TheTist</span>\n            <span class=\"more__meta\">Tarang BPC · Web &amp; brand <span class=\"more__yr\">· 2011 - 13</span"
+   },
+   {
+    "href": "#more/music",
+    "name": "Music Platform",
+    "meta": "Streaming · Mobile & web · 2019 - 21",
+    "html": "<li class=\"more__row mo-in\" style=\"--i:5\">\n          <a class=\"more__btn\" href=\"#more/music\">\n            <span class=\"more__idx\">03</span>\n            <span class=\"more__name\">Music Platform</span>\n            <span class=\"more__meta\">Streaming · Mobile &amp; web <span class=\"more__yr\">· 2019 - 21<"
+   },
+   {
+    "href": "#more/meta",
+    "name": "Metaverse",
+    "meta": "Web3 · 3D experience · 2022",
+    "html": "<li class=\"more__row mo-in\" style=\"--i:6\">\n          <a class=\"more__btn\" href=\"#more/meta\">\n            <span class=\"more__idx\">04</span>\n            <span class=\"more__name\">Metaverse</span>\n            <span class=\"more__meta\">Web3 · 3D experience <span class=\"more__yr\">· 2022</span></span>\n     "
+   },
+   {
+    "href": "#more/gov",
+    "name": "Government Services",
+    "meta": "Dubai Police, Ministry of Labour · Public sector · 2015 - 21",
+    "html": "<li class=\"more__row mo-in\" style=\"--i:7\">\n          <a class=\"more__btn\" href=\"#more/gov\">\n            <span class=\"more__idx\">05</span>\n            <span class=\"more__name\">Government Services</span>\n            <span class=\"more__meta\">Dubai Police, Ministry of Labour · Public sector <span class="
+   },
+   {
+    "href": "#more/ent",
+    "name": "Enterprise & Banking",
+    "meta": "Dubai Islamic Bank, DIFC, GSK · Enterprise · 2015 - now",
+    "html": "<li class=\"more__row mo-in\" style=\"--i:8\">\n          <a class=\"more__btn\" href=\"#more/ent\">\n            <span class=\"more__idx\">06</span>\n            <span class=\"more__name\">Enterprise &amp; Banking</span>\n            <span class=\"more__meta\">Dubai Islamic Bank, DIFC, GSK · Enterprise <span class=\""
+   },
+   {
+    "href": "#more/branding",
+    "name": "Branding",
+    "meta": "Logos, wordmarks & lettermarks · 2020 - now",
+    "html": "<li class=\"more__row mo-in\" style=\"--i:9\">\n          <a class=\"more__btn\" href=\"#more/branding\">\n            <span class=\"more__idx\">07</span>\n            <span class=\"more__name\">Branding</span>\n            <span class=\"more__meta\">Logos, wordmarks &amp; lettermarks <span class=\"more__yr\">· 2020 - "
+   }
+  ]
+ }
+}
