@@ -1,0 +1,41 @@
+{
+  "enabledPlugins": {
+    "taste-skill@taste-skill": true,
+    "unslop@heydamir": true,
+    "hallmark@hallmark": true,
+    "astryx@astryx": true,
+    "21st@21st": true
+  },
+  "extraKnownMarketplaces": {
+    "taste-skill": {
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      }
+    },
+    "heydamir": {
+      "source": {
+        "source": "github",
+        "repo": "heydamir/unslop"
+      }
+    },
+    "hallmark": {
+      "source": {
+        "source": "github",
+        "repo": "Nutlope/hallmark"
+      }
+    },
+    "astryx": {
+      "source": {
+        "source": "github",
+        "repo": "meta/astryx"
+      }
+    },
+    "21st": {
+      "source": {
+        "source": "github",
+        "repo": "21st-dev/claude-code-plugin"
+      }
+    }
+  }
+}
