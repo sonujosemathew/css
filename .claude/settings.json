@@ -1,7 +1,8 @@
 {
   "enabledPlugins": {
     "taste-skill@taste-skill": true,
-    "unslop@heydamir": true
+    "unslop@heydamir": true,
+    "hallmark@hallmark": true
   },
   "extraKnownMarketplaces": {
     "taste-skill": {
@@ -14,6 +15,12 @@
       "source": {
         "source": "github",
         "repo": "heydamir/unslop"
+      }
+    },
+    "hallmark": {
+      "source": {
+        "source": "github",
+        "repo": "Nutlope/hallmark"
       }
     }
   }
